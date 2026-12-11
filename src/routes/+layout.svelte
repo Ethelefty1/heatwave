@@ -1,10 +1,27 @@
 <script>
 	import './layout.css';
+	
 	let { children } = $props();
 </script>
-<nav>
-	<a href="/">Home</a>
-	<a href="/browse">Browse</a>
-	<a href="/contact">Contact</a>
-</nav>
+<div class="navbar bg-base-100 shadow-sm">
+  <div class="flex-1">
+   <img src= "/logo.png" class="h-20" alt= "Brand logo"/>
+  </div>
+  <div class="flex-none">
+    <ul class="menu menu-horizontal px-1">
+     
+    <li>
+        <details>
+          <summary>Parent</summary>
+          <ul class="bg-base-100 rounded-t-none p-2">
+            <li><a href="/">Home</a></li>
+            <li><a href ="browse">Browse</a></li>
+			    <li><a href ="contact">Contact</a></li>
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </div>
+</div>
+
 {@render children()}
