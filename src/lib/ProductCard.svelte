@@ -16,8 +16,7 @@
     <div class ="text-center">
         <button class= "btn btn-secondary  h-12 w-full">
             {product.name}${product.price}
-            <br>
-            {product.description}
+       
 
         </button>
     </div>

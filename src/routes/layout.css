@@ -1,3 +1,5 @@
+@import '@fontsource/press-start-2p';
+@import '@fontsource-variable/fira-code';
 @import 'tailwindcss';
 @plugin "daisyui";
 
@@ -35,3 +37,8 @@
   --depth: 0;
   --noise: 0;
 }
+@theme{
+  --font-sans: "Fira Code Variable", monospace;
+  --font-heading:"Press Start 2P", serif
+}
+h1,h2,h3{font-family:var(--font-heading);letter-spacing:0.02em;}
